@@ -1,3 +1,10 @@
+[Ready-to-use version](https://drive.google.com/open?id=0B37FK_YH00pTNGhFbndYQXZqOTg)
+
+***
+
+or you can try the full config steps:
+
+
 1. Download Wildfly 10
 
 http://wildfly.org/
