@@ -1,3 +1,11 @@
 [Home](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki)
 
 [Requirements](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Requirements)
+
+1. [MySql](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/MySql)
+
+2. [Java](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Java)
+
+3. [OpenFire](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/OpenFire)
+
+4. [Wildfly](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Wildfly)
