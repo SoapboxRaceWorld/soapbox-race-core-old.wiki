@@ -80,5 +80,3 @@ email config example:
     <outbound-socket-binding name="mail-smtp-gmail" source-port="0" fixed-source-port="false">
       <remote-destination host="smtp.gmail.com" port="465" />
     </outbound-socket-binding>
-
-donations: https://www.patreon.com/nilzao
