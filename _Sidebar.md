@@ -9,3 +9,5 @@
 3. [OpenFire](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/OpenFire)
 
 4. [Wildfly](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Wildfly)
+
+5. [Releases](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Releases)
