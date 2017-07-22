@@ -1,0 +1,1 @@
+https://github.com/SoapboxRaceWorld/soapbox-race-core/releases/latest
