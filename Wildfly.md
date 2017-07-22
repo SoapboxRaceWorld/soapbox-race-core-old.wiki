@@ -1,3 +1,14 @@
+1. Download Wildfly 10
+
+http://wildfly.org/
+
+***
+
+2. Add Mysql jdbc to wildfly
+
+***
+
+3. Configure your standalone.xml
 
 standalone.xml need to have gzip, here an example
 
