@@ -1,3 +1,11 @@
+Ready-to-use
+
+[OpenFire windows version](https://drive.google.com/open?id=0B37FK_YH00pTd3lISmt2NFcwa3c)
+
+
+***
+
+
 Using openfire 4.0.2
 
     http://www.igniterealtime.org/downloads/index.jsp#openfire
