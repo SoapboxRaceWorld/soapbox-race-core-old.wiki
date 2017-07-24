@@ -24,7 +24,7 @@ launcher, nice website with player ranking by money, modded game files, latest s
 
 2017/2017
 
-4. World return 2nd time with soapbox lan udp-server
+4. World return (2nd time with soapbox lan udp-server)
 
 Same from 1st time, but now with soapbox lan udp-server 1v1 racing.
 
