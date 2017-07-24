@@ -1,6 +1,6 @@
 Ready-to-use
 
-[OpenFire](https://drive.google.com/open?id=0B37FK_YH00pTVi1Bd0dIZzlnSTA)
+[Download OpenFire](https://drive.google.com/open?id=0B37FK_YH00pTVi1Bd0dIZzlnSTA)
 
 * Extract the files
 
