@@ -7,6 +7,11 @@
 * Windows run wildfly.bat
 * Linux run `wildfly/bin/standalone.sh -b 0.0.0.0`
 
+***
+
+`wildfly/standalone/configuration/standalone.xml` file examples
+
+
 system property example:
 
 	 <system-properties>
