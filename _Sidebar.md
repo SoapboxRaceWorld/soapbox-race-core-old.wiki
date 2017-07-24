@@ -15,3 +15,5 @@
 [How it works?](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/How-it-works%3F)
 
 [Let's REMAKE!](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Let's-REMAKE!)
+
+[Failed-Projects](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Failed-Projects)
