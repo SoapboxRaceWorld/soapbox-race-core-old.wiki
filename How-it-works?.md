@@ -5,3 +5,6 @@ SoapBox Race Core runs inside [Wildfly](http://wildfly.org), using http.
 [OpenFire](https://www.igniterealtime.org/projects/openfire/index.jsp) is the xmpp/jabber chat server.
 
 Racing server and Freeroam server are not available.
+
+
+![](http://imgur.com/Ga289QK)
