@@ -11,3 +11,5 @@
 4. [Wildfly](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Wildfly)
 
 5. [Releases](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Releases)
+
+[How it works?](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/How-it-works%3F)
