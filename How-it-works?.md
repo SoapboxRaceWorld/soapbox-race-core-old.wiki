@@ -7,3 +7,8 @@ SoapBox Race Core runs inside [Wildfly](http://wildfly.org), using http.
 Racing server and Freeroam server are not available.
 
 ![](http://i.imgur.com/Ga289QK.png)
+
+If you want our freeroam/race prototypes, you have 2 options:
+
+* help us with the code, so we can share it
+* wait until we finish it.
