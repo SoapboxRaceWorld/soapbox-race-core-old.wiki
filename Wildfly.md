@@ -1,7 +1,12 @@
 [Wildfly download](https://drive.google.com/open?id=0B37FK_YH00pTZjNySi1KQ1FoREk)
 
-1. Configure your standalone.xml
- 
+1. Extract the files
+2. Configure your `wildfly/standalone/configuration/standalone.xml` file
+3. put soapbox-race-core.war inside folder `wildfly/standalone/deployments`
+
+* Windows run wildfly.bat
+* Linux run `wildfly/bin/standalone.sh -b 0.0.0.0`
+
 system property example:
 
 	 <system-properties>
