@@ -1,3 +1,5 @@
+Ready-to-use
+
 [Wildfly download](https://drive.google.com/open?id=0B37FK_YH00pTZjNySi1KQ1FoREk)
 
 1. Extract the files
