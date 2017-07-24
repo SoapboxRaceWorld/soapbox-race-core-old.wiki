@@ -8,3 +8,4 @@ We have only lechers asking for ready-to-use code or ready-to-use compiled serve
 
 ![](http://i.imgur.com/4v3qr6M.png)
 
+We have history, check the [Failed-Projects](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Failed-Projects) page.
