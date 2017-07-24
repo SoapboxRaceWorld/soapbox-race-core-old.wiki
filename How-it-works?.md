@@ -1,7 +1,7 @@
-SoapBox Race Core runs inside Wildfly, using http.
+SoapBox Race Core runs inside [Wildfly](http://wildfly.org), using http.
 
-Mysql ([or any db with hibernate dialect support](https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/dialect/package-summary.html)) is the database
+[Mysql](https://dev.mysql.com/) ([or any db with hibernate dialect support](https://docs.jboss.org/hibernate/orm/5.2/javadocs/org/hibernate/dialect/package-summary.html)) is the database
 
-OpenFire is the xmpp/jabber chat server.
+[OpenFire](https://www.igniterealtime.org/projects/openfire/index.jsp) is the xmpp/jabber chat server.
 
 Racing server and Freeroam server are not available.
