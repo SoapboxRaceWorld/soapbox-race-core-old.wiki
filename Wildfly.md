@@ -4,7 +4,8 @@ Ready-to-use
 
 1. Extract the files
 2. Configure your `wildfly/standalone/configuration/standalone.xml` file
-3. put soapbox-race-core.war inside folder `wildfly/standalone/deployments`
+3. Go to latest [github release page](https://github.com/SoapboxRaceWorld/soapbox-race-core/releases/latest)
+3. Download soapbox-race-core.war and put inside folder `wildfly/standalone/deployments`
 
 * Windows run wildfly.bat
 * Linux run `wildfly/bin/standalone.sh -b 0.0.0.0`
