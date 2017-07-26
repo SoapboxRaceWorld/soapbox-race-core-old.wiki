@@ -10,8 +10,6 @@
 
 4. [Wildfly](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Wildfly)
 
-5. [Releases](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Releases)
-
 [How does it work?](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/How-does-it-work%3F)
 
 [Let's REMAKE!](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Let's-REMAKE!)
