@@ -11,5 +11,4 @@ https://dev.mysql.com/
 3. Download and extract full-script.sql.7z
 4. import full-script.sql file to mysql
 
-https://github.com/SoapboxRaceWorld/soapbox-race-core/tree/master/sql
 
