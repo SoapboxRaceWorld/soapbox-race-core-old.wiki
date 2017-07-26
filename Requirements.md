@@ -5,5 +5,6 @@ To host a sbrw-core server, you need:
 * [OpenFire](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/OpenFire) 4.0.2 xmpp server (modded)
 * [Wildfly 10](https://github.com/SoapboxRaceWorld/soapbox-race-core/wiki/Wildfly)
 * [soapbox-race-core.war file](https://github.com/SoapboxRaceWorld/soapbox-race-core/releases/latest)
+* [full-script.sql file](https://github.com/SoapboxRaceWorld/soapbox-race-core/releases/latest)
 
 To run races or freeroam, you must find another project, or implement your own udp servers.
