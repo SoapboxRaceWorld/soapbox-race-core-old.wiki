@@ -33,3 +33,4 @@ go to url:
 - find xmpp.domain
 - set xmpp.domain to your public ip
 - Save
+- Restart OpenFire
