@@ -8,7 +8,7 @@ just like offline, without powerups, without chat, hosted in russia
 
 2015
 
-2. Nfsw reborn
+2. [Nfsw reborn](https://www.elitepvpers.com/forum/need-speed-world/3792605-nfs-world-project-reborn.html)
 
 launcher + hamachi, soapbox lan version modded, no mp.
 
