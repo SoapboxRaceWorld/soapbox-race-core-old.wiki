@@ -40,7 +40,7 @@ launcher, latest world return sources + modifications, real videos, facebook, pl
 
 2017
 
-Nfsw revived
+[Nfsw revived](https://www.elitepvpers.com/forum/need-speed-world/4192138-nfs-world-revived-discord-server-inside.html)
 
 Only promises, nothing done, project "owner" told us about start working on launcher first.
 
