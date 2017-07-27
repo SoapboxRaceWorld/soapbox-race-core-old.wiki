@@ -5,7 +5,7 @@ Ready-to-use
 * Extract the files
 
 
-* Windows run `openfire.bat`
+* Windows edit `openfire.bat` put `set EXE4J_JAVA_HOME=C:\YOUR\JAVA\32bit\PATH` and run `openfire.bat`
 
 * Linux run `openfire/bin/openfire start`
 
