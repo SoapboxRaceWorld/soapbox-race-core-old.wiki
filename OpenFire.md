@@ -12,6 +12,18 @@ Ready-to-use
 
 ***
 
+go to url:
+
+http://localhost:9090
+
+login as
+
+user: admin
+
+password: admin
+
+***
+
 change xmpp.domain
 
 go to url:
