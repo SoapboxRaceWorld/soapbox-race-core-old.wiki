@@ -38,7 +38,7 @@ launcher, latest world return sources + modifications, real videos, facebook, pl
 
 ***
 
-2017
+2017/2017
 
 [Nfsw revived](https://www.elitepvpers.com/forum/need-speed-world/4192138-nfs-world-revived-discord-server-inside.html)
 
