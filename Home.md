@@ -3,10 +3,10 @@ Welcome to the soapbox-race-core wiki!
 This project is a working-in-progress on restoring a server compatible with a MMO racing game beloved by thousands worldwide.
 
 FAQ:
-https://forum.soapboxrace.world/threads/frequently-asked-questions.8/
+https://soapboxrace.world/faq.php
 
-Official forum:
-https://forum.soapboxrace.world/
+Discord:
+https://discord.gg/TUsXvVp
 
 Facebook page:
 https://www.facebook.com/SoapBoxRaceWorld/
